@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block title %}Contact Us - My School{% endblock %}
+{% block content %}
+  <h2>Contact Us</h2>
+  <p>We would love to hear from you! Reach us at:</p>
+  
+  <ul>
+    <li>Email: info@myschool.com</li>
+    <li>Phone: +91 98765 43210</li>
+    <li>Address: 123, Knowledge Road, Bengaluru, India</li>
+  </ul>
+  
+  <h4>Send us a message</h4>
+  <form>
+    <div class="mb-3">
+      <label class="form-label">Your Name</label>
+      <input type="text" class="form-control" placeholder="Enter name">
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input type="email" class="form-control" placeholder="Enter email">
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Message</label>
+      <textarea class="form-control" rows="4" placeholder="Type message"></textarea>
+    </div>
+    <button class="btn btn-primary">Submit</button>
+  </form>
+{% endblock %}

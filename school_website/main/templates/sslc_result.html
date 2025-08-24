@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}SSLC Results{% endblock %}
+
+{% block content %}
+<h2 class="text-center">SSLC Top Results</h2>
+<p class="text-muted text-center">Here are the best performing students in SSLC exams.</p>
+
+<table class="table table-bordered table-striped mt-4">
+  <thead class="table-dark">
+    <tr>
+      <th>Rank</th>
+      <th>Student Name</th>
+      <th>Roll Number</th>
+      <th>Marks</th>
+      <th>Percentage</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for student in results %}
+    <tr>
+      <td>{{ student.rank }}</td>
+      <td>{{ student.student_name }}</td>
+      <td>{{ student.roll_number }}</td>
+      <td>{{ student.marks }}</td>
+      <td>{{ student.percentage }}%</td>
+    </tr>
+    {% empty %}
+    <tr>
+      <td colspan="5" class="text-center">No results uploaded yet.</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}
